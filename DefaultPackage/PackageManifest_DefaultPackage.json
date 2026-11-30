@@ -1,5 +1,5 @@
 {
-  "version": "20261127164251",
+  "version": "20261130151632",
   "items": {
     "DefaultPackage/game_prefabs_entry": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2c106cf5ca538b060228b85f24b92b19",
@@ -6162,9 +6162,9 @@
       "fileHash": "d69857a4ad231d212242d87641cc5c27"
     },
     "DefaultPackage/game_dll_gamelogic_dll_bytes": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/46818484731842f9447346aef0d7a130",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f78f22e134243bd60c42d914a9f2f8d1",
       "localBasename": "game_dll_gamelogic_dll_bytes.bundle",
-      "fileHash": "46818484731842f9447346aef0d7a130"
+      "fileHash": "f78f22e134243bd60c42d914a9f2f8d1"
     },
     "DefaultPackage/game_dll_metahotfix_dll_bytes": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c5a5844cd2f10199d2ced7af2fa8c854",
