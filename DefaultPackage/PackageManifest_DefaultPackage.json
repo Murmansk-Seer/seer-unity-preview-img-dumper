@@ -1,5 +1,5 @@
 {
-  "version": "20261204001848",
+  "version": "20261204160735",
   "items": {
     "DefaultPackage/game_prefabs_entry": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2c106cf5ca538b060228b85f24b92b19",
@@ -62,9 +62,9 @@
       "fileHash": "68207586aa84ca328fbf0f1f7c36a964"
     },
     "DefaultPackage/defaultpackage_assets_game_prefabs_pet_body_3.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b9e3d5b5591666bb71a29de23753f5f8",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8dda92bc0546e78434bb88195afe8e23",
       "localBasename": "defaultpackage_assets_game_prefabs_pet_body_3.bundle.bundle",
-      "fileHash": "b9e3d5b5591666bb71a29de23753f5f8"
+      "fileHash": "8dda92bc0546e78434bb88195afe8e23"
     },
     "DefaultPackage/defaultpackage_assets_game_prefabs_pet_body_4.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/45d02672ea1d458600b575b15e0bd2c7",
@@ -6162,9 +6162,9 @@
       "fileHash": "d69857a4ad231d212242d87641cc5c27"
     },
     "DefaultPackage/game_dll_gamelogic_dll_bytes": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/33daf6ec43522f7386e6c4ef1cd915be",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f59b98896cfa77ba6fda161c2ae7113b",
       "localBasename": "game_dll_gamelogic_dll_bytes.bundle",
-      "fileHash": "33daf6ec43522f7386e6c4ef1cd915be"
+      "fileHash": "f59b98896cfa77ba6fda161c2ae7113b"
     },
     "DefaultPackage/game_dll_metahotfix_dll_bytes": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c5a5844cd2f10199d2ced7af2fa8c854",
@@ -6207,9 +6207,9 @@
       "fileHash": "6d62d89ffa7730aed3010971d12d75ea"
     },
     "DefaultPackage/game_dll_weeklyupdate_dll_bytes": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/925b5f29aca95a3d6cd849d7b441b4bb",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8fc3a1b98aea77fc8d1f9ff939ab87ec",
       "localBasename": "game_dll_weeklyupdate_dll_bytes.bundle",
-      "fileHash": "925b5f29aca95a3d6cd849d7b441b4bb"
+      "fileHash": "8fc3a1b98aea77fc8d1f9ff939ab87ec"
     },
     "DefaultPackage/game_dll_yooasset_dll_bytes": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3885629a7091e6a79c85ed713831a69f",
@@ -6217,9 +6217,9 @@
       "fileHash": "3885629a7091e6a79c85ed713831a69f"
     },
     "DefaultPackage/game_configs_clientcustom": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b72f070734c6a8b10a7af1e7a45a337f",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4c3605ac8bf18d0c46840a4bd8a51dfb",
       "localBasename": "game_configs_clientcustom.bundle",
-      "fileHash": "b72f070734c6a8b10a7af1e7a45a337f"
+      "fileHash": "4c3605ac8bf18d0c46840a4bd8a51dfb"
     },
     "DefaultPackage/game_configs_clientcustom_transtycoonlevel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/1d08612ad07921709505b73de49f6485",
@@ -11052,9 +11052,9 @@
       "fileHash": "13b5ceb04b62fe5095d57b5d7a5458a8"
     },
     "DefaultPackage/art_ui_namecard_smallcard": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/797526e7c1a0acbdc50f83e5de852024",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ac7500f731677e0afae93c6af9b4a026",
       "localBasename": "art_ui_namecard_smallcard.bundle",
-      "fileHash": "797526e7c1a0acbdc50f83e5de852024"
+      "fileHash": "ac7500f731677e0afae93c6af9b4a026"
     },
     "DefaultPackage/art_ui_nono_chip": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dd91dbc85424880813d4378ea3ddfed9",
@@ -12192,9 +12192,9 @@
       "fileHash": "22d41a1ffdb69f81aa8c4f1dd0657e00"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_body_34.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5d0e7a2fa1d8b708bc17e71841dfc66d",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0d162f1887751e321aa222274047b95c",
       "localBasename": "defaultpackage_assets_art_ui_assets_pet_body_34.bundle.bundle",
-      "fileHash": "5d0e7a2fa1d8b708bc17e71841dfc66d"
+      "fileHash": "0d162f1887751e321aa222274047b95c"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_body_35.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6314989f279ddd6552c4da7464243685",
@@ -15477,9 +15477,9 @@
       "fileHash": "fd86b42beaa5afe637a7519dd023b725"
     },
     "DefaultPackage/art_ui_namecard_cardbg_71": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7aebfef32806ff37720f6f0b6687a18f",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/87f13562d1fffae08fec5c2684361e37",
       "localBasename": "art_ui_namecard_cardbg_71.bundle",
-      "fileHash": "7aebfef32806ff37720f6f0b6687a18f"
+      "fileHash": "87f13562d1fffae08fec5c2684361e37"
     },
     "DefaultPackage/art_ui_achieve_rank": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/217666ade468aff7cca8599079993590",
@@ -22222,9 +22222,9 @@
       "fileHash": "54e8bba7dcbb404063a5becdf4a88956"
     },
     "DefaultPackage/game_ui_autocard": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cef838dcfc7c939a4959b5f22d40f233",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0a8f1589013706da3bf2f02531d866bd",
       "localBasename": "game_ui_autocard.bundle",
-      "fileHash": "cef838dcfc7c939a4959b5f22d40f233"
+      "fileHash": "0a8f1589013706da3bf2f02531d866bd"
     },
     "DefaultPackage/game_ui_autocard_playback": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0cfaf9773fc22b590c61e4552b46599f",
