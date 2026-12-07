@@ -1,5 +1,5 @@
 {
-  "version": "20261204160735",
+  "version": "20261207150635",
   "items": {
     "DefaultPackage/game_prefabs_entry": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2c106cf5ca538b060228b85f24b92b19",
@@ -22252,9 +22252,9 @@
       "fileHash": "092aad0e6edaf7c16370bb03d89a25bc"
     },
     "DefaultPackage/game_ui_autocardactivitycanglan": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4c0c5fac559fc1a16d0b6ac9676d6031",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/67873aa4df8cf63b32c99609cc699fea",
       "localBasename": "game_ui_autocardactivitycanglan.bundle",
-      "fileHash": "4c0c5fac559fc1a16d0b6ac9676d6031"
+      "fileHash": "67873aa4df8cf63b32c99609cc699fea"
     },
     "DefaultPackage/game_ui_autocardactivitycenter": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/52d85bbf8eb68387432b11b463a0a888",
@@ -22272,9 +22272,9 @@
       "fileHash": "e00c02bbae8ef44f8a868c3ac8199a4d"
     },
     "DefaultPackage/game_ui_autocardbp": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/30c2f40cc5aff40bdbe7cc3ea15db34e",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/987f789603b5cb2d303d079b9a8b1878",
       "localBasename": "game_ui_autocardbp.bundle",
-      "fileHash": "30c2f40cc5aff40bdbe7cc3ea15db34e"
+      "fileHash": "987f789603b5cb2d303d079b9a8b1878"
     },
     "DefaultPackage/game_ui_autocardcareerpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a09cd0f4528fabc9406529cf8267847b",
