@@ -1,5 +1,5 @@
 {
-  "version": "20261207150635",
+  "version": "20261210223319",
   "items": {
     "DefaultPackage/game_prefabs_entry": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2c106cf5ca538b060228b85f24b92b19",
@@ -72,14 +72,14 @@
       "fileHash": "45d02672ea1d458600b575b15e0bd2c7"
     },
     "DefaultPackage/defaultpackage_assets_game_prefabs_pet_body_5.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/929809b6ca8d2f8a3c89e46d48b767f3",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/554a08649d6e8de2a880f93e1fbf30be",
       "localBasename": "defaultpackage_assets_game_prefabs_pet_body_5.bundle.bundle",
-      "fileHash": "929809b6ca8d2f8a3c89e46d48b767f3"
+      "fileHash": "554a08649d6e8de2a880f93e1fbf30be"
     },
     "DefaultPackage/art_ui_mainstoryline_dialogue": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b6aa031f91d9d85521ea316306802116",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cacd8b34b746b849f47c41c6d220e4f0",
       "localBasename": "art_ui_mainstoryline_dialogue.bundle",
-      "fileHash": "b6aa031f91d9d85521ea316306802116"
+      "fileHash": "cacd8b34b746b849f47c41c6d220e4f0"
     },
     "DefaultPackage/game_prefabs_year2025_bgm": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7f863b613db12de125d914dcbdb86a48",
@@ -97,9 +97,9 @@
       "fileHash": "aab522596962aef3e6abf8b85633ddda"
     },
     "DefaultPackage/game_prefabs_year2025_charactor": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/91460b544072be907af15dc78e16e313",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4cbf863fab861df5ea3e0648a53f80c4",
       "localBasename": "game_prefabs_year2025_charactor.bundle",
-      "fileHash": "91460b544072be907af15dc78e16e313"
+      "fileHash": "4cbf863fab861df5ea3e0648a53f80c4"
     },
     "DefaultPackage/game_prefabs_year2025_gun": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8565931889819994a75afb31bee15c38",
@@ -6121,6 +6121,26 @@
       "localBasename": "art_ui_mainstoryline_image_res_music_rakai_06_bgm.bundle",
       "fileHash": "8677926db9c358e763646c0f33848060"
     },
+    "DefaultPackage/art_ui_mainstoryline_image_res_music_rakai_07_bgm": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2f9d5277c4c5608dbba5959edf880bdd",
+      "localBasename": "art_ui_mainstoryline_image_res_music_rakai_07_bgm.bundle",
+      "fileHash": "2f9d5277c4c5608dbba5959edf880bdd"
+    },
+    "DefaultPackage/art_ui_mainstoryline_image_res_music_rakai_08_bgm": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/853844e8ca02a432aaf98c841817cddc",
+      "localBasename": "art_ui_mainstoryline_image_res_music_rakai_08_bgm.bundle",
+      "fileHash": "853844e8ca02a432aaf98c841817cddc"
+    },
+    "DefaultPackage/art_ui_mainstoryline_image_res_music_rakai_09_bgm": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dfcf3424784a3927fa0eb9a834cda3b0",
+      "localBasename": "art_ui_mainstoryline_image_res_music_rakai_09_bgm.bundle",
+      "fileHash": "dfcf3424784a3927fa0eb9a834cda3b0"
+    },
+    "DefaultPackage/art_ui_mainstoryline_image_res_music_rakai_10_bgm": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/86808e7b388efe9ee1f76d2caf586c2a",
+      "localBasename": "art_ui_mainstoryline_image_res_music_rakai_10_bgm.bundle",
+      "fileHash": "86808e7b388efe9ee1f76d2caf586c2a"
+    },
     "DefaultPackage/art_ui_mainstoryline_image_res_music_sgls_pure": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4bc4038fe2c2873cee62dc1d2ff1673c",
       "localBasename": "art_ui_mainstoryline_image_res_music_sgls_pure.bundle",
@@ -6162,9 +6182,9 @@
       "fileHash": "d69857a4ad231d212242d87641cc5c27"
     },
     "DefaultPackage/game_dll_gamelogic_dll_bytes": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f59b98896cfa77ba6fda161c2ae7113b",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2342442881709d7e42ed98e62b3debf1",
       "localBasename": "game_dll_gamelogic_dll_bytes.bundle",
-      "fileHash": "f59b98896cfa77ba6fda161c2ae7113b"
+      "fileHash": "2342442881709d7e42ed98e62b3debf1"
     },
     "DefaultPackage/game_dll_metahotfix_dll_bytes": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c5a5844cd2f10199d2ced7af2fa8c854",
@@ -6207,9 +6227,9 @@
       "fileHash": "6d62d89ffa7730aed3010971d12d75ea"
     },
     "DefaultPackage/game_dll_weeklyupdate_dll_bytes": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8fc3a1b98aea77fc8d1f9ff939ab87ec",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d7c7d283bd9b841f5d66735e7e718e31",
       "localBasename": "game_dll_weeklyupdate_dll_bytes.bundle",
-      "fileHash": "8fc3a1b98aea77fc8d1f9ff939ab87ec"
+      "fileHash": "d7c7d283bd9b841f5d66735e7e718e31"
     },
     "DefaultPackage/game_dll_yooasset_dll_bytes": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3885629a7091e6a79c85ed713831a69f",
@@ -6217,9 +6237,9 @@
       "fileHash": "3885629a7091e6a79c85ed713831a69f"
     },
     "DefaultPackage/game_configs_clientcustom": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4c3605ac8bf18d0c46840a4bd8a51dfb",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/780ffeb43fa124b5ee363c4d7c90010f",
       "localBasename": "game_configs_clientcustom.bundle",
-      "fileHash": "4c3605ac8bf18d0c46840a4bd8a51dfb"
+      "fileHash": "780ffeb43fa124b5ee363c4d7c90010f"
     },
     "DefaultPackage/game_configs_clientcustom_transtycoonlevel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/1d08612ad07921709505b73de49f6485",
@@ -7697,9 +7717,9 @@
       "fileHash": "30cd2f8dfb10e35efcd25ad27532a9a9"
     },
     "DefaultPackage/game_spine_fourspiritsactivityseer": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cea951ab45e40895cfa653be20798b46",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cba8860f749d213beea131000ee92ce1",
       "localBasename": "game_spine_fourspiritsactivityseer.bundle",
-      "fileHash": "cea951ab45e40895cfa653be20798b46"
+      "fileHash": "cba8860f749d213beea131000ee92ce1"
     },
     "DefaultPackage/game_spine_legendofdice_4695": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b15b0c574804aa8211b36a743a91908a",
@@ -7805,6 +7825,21 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3f321fbab61c41c415ae296d5c635b92",
       "localBasename": "game_spine_oceantreasureactivity_player.bundle",
       "fileHash": "3f321fbab61c41c415ae296d5c635b92"
+    },
+    "DefaultPackage/game_spine_petdictionaryactivity_boss": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/16c2fbc9f72c3da54ae0f2e4910c810b",
+      "localBasename": "game_spine_petdictionaryactivity_boss.bundle",
+      "fileHash": "16c2fbc9f72c3da54ae0f2e4910c810b"
+    },
+    "DefaultPackage/game_spine_petdictionaryactivity_monster": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/00e84a21168c792eb415750a39f7a58e",
+      "localBasename": "game_spine_petdictionaryactivity_monster.bundle",
+      "fileHash": "00e84a21168c792eb415750a39f7a58e"
+    },
+    "DefaultPackage/game_spine_petdictionaryactivity_role": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d1ad69f3b26e4ffd4ce2542fd30920b1",
+      "localBasename": "game_spine_petdictionaryactivity_role.bundle",
+      "fileHash": "d1ad69f3b26e4ffd4ce2542fd30920b1"
     },
     "DefaultPackage/game_spine_somuamodel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3ca9f2b0de56c7b2ff7e67355010c1e4",
@@ -10572,9 +10607,9 @@
       "fileHash": "129788424491153d03be9dbb65ed0708"
     },
     "DefaultPackage/game_videos_welcome_loop": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d8256931d472240cceca3dbd93494cd4",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8483d62ec0eb23a3bded500eb1e63b0d",
       "localBasename": "game_videos_welcome_loop.bundle",
-      "fileHash": "d8256931d472240cceca3dbd93494cd4"
+      "fileHash": "8483d62ec0eb23a3bded500eb1e63b0d"
     },
     "DefaultPackage/game_videos_welcome_loop_temp": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f7958f1bde0e5d8f966319d722a74628",
@@ -10587,9 +10622,9 @@
       "fileHash": "b4d222316eaef326c326ac1dbd18c95d"
     },
     "DefaultPackage/game_videos_welcome_loop_vp8": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d98b33a0d27a6a1b5f1616e13419c720",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2940a755b1504c6d90c9d70b7d7a3504",
       "localBasename": "game_videos_welcome_loop_vp8.bundle",
-      "fileHash": "d98b33a0d27a6a1b5f1616e13419c720"
+      "fileHash": "2940a755b1504c6d90c9d70b7d7a3504"
     },
     "DefaultPackage/game_videos_xinshoumanhua1": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0769035e4fb014f178114248e02a6f3a",
@@ -10741,6 +10776,11 @@
       "localBasename": "art_ui_mainstoryline_image_res_video_sgls_evolve.bundle",
       "fileHash": "becafd8c3cd0b4e17b195f32ca8c2687"
     },
+    "DefaultPackage/art_ui_mainstoryline_image_res_video_story1028dance": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/15382bc0b150cf305705310ea45fc85b",
+      "localBasename": "art_ui_mainstoryline_image_res_video_story1028dance.bundle",
+      "fileHash": "15382bc0b150cf305705310ea45fc85b"
+    },
     "DefaultPackage/art_ui_mainstoryline_image_res_video_story_101201": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/28392a6720dd1e758676afe199f43dd8",
       "localBasename": "art_ui_mainstoryline_image_res_video_story_101201.bundle",
@@ -10802,9 +10842,9 @@
       "fileHash": "abe12859bfb14f9a6790dd85d852424e"
     },
     "DefaultPackage/game_font": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a13d42bdbe448f00e438c87309eafb87",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ade6a3e90bfabffff51ab2322517c1b8",
       "localBasename": "game_font.bundle",
-      "fileHash": "a13d42bdbe448f00e438c87309eafb87"
+      "fileHash": "ade6a3e90bfabffff51ab2322517c1b8"
     },
     "DefaultPackage/game_font_common_sprites": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/23877906c4ab05c7cf2a665fd0f79323",
@@ -10887,14 +10927,14 @@
       "fileHash": "40ae9b5391b5737a72d307472c2f5b13"
     },
     "DefaultPackage/art_ui_battleeffect_headframe": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/10bdf04c6535fdc60c0d7dd4a6c7e5b0",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a158e8bfcf57f83fa6e74f3d461e9b28",
       "localBasename": "art_ui_battleeffect_headframe.bundle",
-      "fileHash": "10bdf04c6535fdc60c0d7dd4a6c7e5b0"
+      "fileHash": "a158e8bfcf57f83fa6e74f3d461e9b28"
     },
     "DefaultPackage/art_ui_battleeffect_signbuff": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c38faa34743fc5a53c6a92f307f00261",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e6cfd552bb04b7bb7b1820cf30ec008f",
       "localBasename": "art_ui_battleeffect_signbuff.bundle",
-      "fileHash": "c38faa34743fc5a53c6a92f307f00261"
+      "fileHash": "e6cfd552bb04b7bb7b1820cf30ec008f"
     },
     "DefaultPackage/art_ui_boss": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d1dcaade015df1d6513dcf30e726a3d9",
@@ -11427,9 +11467,9 @@
       "fileHash": "90709b037d089832dc2f2d753c6c0802"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_half_22.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/08ad38ae571745480114aa5ecad58bcc",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2fefee237fe1ef574754a1fe689e11cb",
       "localBasename": "defaultpackage_assets_art_ui_assets_pet_half_22.bundle.bundle",
-      "fileHash": "08ad38ae571745480114aa5ecad58bcc"
+      "fileHash": "2fefee237fe1ef574754a1fe689e11cb"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_half_0.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/add12909636dcf30e6476214fa100476",
@@ -11642,9 +11682,9 @@
       "fileHash": "2e95c6719a85c6efb87151d678ebc756"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_head_21.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4365d9eb7ebc64c2999144177bac2255",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/083715e191b9ee33b2faf5119d65a750",
       "localBasename": "defaultpackage_assets_art_ui_assets_pet_head_21.bundle.bundle",
-      "fileHash": "4365d9eb7ebc64c2999144177bac2255"
+      "fileHash": "083715e191b9ee33b2faf5119d65a750"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_head_16.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/56f30ef09c872edafb3512dcc5ff9d2c",
@@ -11702,9 +11742,9 @@
       "fileHash": "5492050213f1add80a66dbb479c57817"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pve_entry_monster_level_28.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9f2a9908d3f3ae65c5fa12a9691a0730",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/baf42cbec20b1ffa18994f42b7e2c65d",
       "localBasename": "defaultpackage_assets_art_ui_assets_pve_entry_monster_level_28.bundle.bundle",
-      "fileHash": "9f2a9908d3f3ae65c5fa12a9691a0730"
+      "fileHash": "baf42cbec20b1ffa18994f42b7e2c65d"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pve_entry_monster_level_21.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/30fb46dbaf768fe6e5b067dd545d5b93",
@@ -11897,9 +11937,9 @@
       "fileHash": "2f380c8def79725d7ecd0a3c4e472e4f"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_item_doodle_20.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c6cdc2bc6ef4573555939e8daa68cdab",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/10524b9497add31036790d765abec666",
       "localBasename": "defaultpackage_assets_art_ui_assets_item_doodle_20.bundle.bundle",
-      "fileHash": "c6cdc2bc6ef4573555939e8daa68cdab"
+      "fileHash": "10524b9497add31036790d765abec666"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_item_petitem_0.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/037885d649b9c39d13a085b0c3ad5f3d",
@@ -12352,9 +12392,9 @@
       "fileHash": "5ec9b9a311e802cb11d37d412c6489a9"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_body_73.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e73d52e0e924dbfba95e2ff53b68df08",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/658d188e71b709a55829dda1f451ec70",
       "localBasename": "defaultpackage_assets_art_ui_assets_pet_body_73.bundle.bundle",
-      "fileHash": "e73d52e0e924dbfba95e2ff53b68df08"
+      "fileHash": "658d188e71b709a55829dda1f451ec70"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_pet_body_47.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3b91410dcb3aa56fee5c42da4b83e68e",
@@ -14891,6 +14931,11 @@
       "localBasename": "art_ui_mainstoryline_image_res_bgcg_story1028_09_cg.bundle",
       "fileHash": "908376023912ebdda9c74ba596af6fa6"
     },
+    "DefaultPackage/art_ui_mainstoryline_image_res_bgcg_story1028_10_bg": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c913c0ce14f38b03a13b8b1d5fc3561e",
+      "localBasename": "art_ui_mainstoryline_image_res_bgcg_story1028_10_bg.bundle",
+      "fileHash": "c913c0ce14f38b03a13b8b1d5fc3561e"
+    },
     "DefaultPackage/art_ui_mainstoryline_image_res_bgcg_story1028_10_cg": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7a7c4672d6cdd92dcbad92a4017e8a3b",
       "localBasename": "art_ui_mainstoryline_image_res_bgcg_story1028_10_cg.bundle",
@@ -15062,9 +15107,9 @@
       "fileHash": "f931bb2a6157c282fc95942fb8da26dc"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_mainstoryline_image_res_role_21.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3f333453ce96837d04fe597a1f755967",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b36b29fc31ca4083cc060161c5cebe65",
       "localBasename": "defaultpackage_assets_art_ui_assets_mainstoryline_image_res_role_21.bundle.bundle",
-      "fileHash": "3f333453ce96837d04fe597a1f755967"
+      "fileHash": "b36b29fc31ca4083cc060161c5cebe65"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_mainstoryline_image_res_role_9.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e4adbea8663d8e9316b607d47d9fdb80",
@@ -15117,9 +15162,9 @@
       "fileHash": "eca15b602d7d6a6e9cc737bd99d4464b"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_countermark_icon_7.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/91adb4118b52821fc0393a31bd80b5fe",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/fc4437ccdd9cd31a17f0484989f8b415",
       "localBasename": "defaultpackage_assets_art_ui_assets_countermark_icon_7.bundle.bundle",
-      "fileHash": "91adb4118b52821fc0393a31bd80b5fe"
+      "fileHash": "fc4437ccdd9cd31a17f0484989f8b415"
     },
     "DefaultPackage/art_ui_mainstoryline_image_chapterstagetitle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c04dcf409804f8ae1631fc6b178257de",
@@ -15492,9 +15537,9 @@
       "fileHash": "3354da2d4a9a10ed6c69f076eac48075"
     },
     "DefaultPackage/art_ui_achieve_title": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/22f76161505813e4b9613365ec4629c8",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cf9ae11ad72bb1708a9a03504fe4a08c",
       "localBasename": "art_ui_achieve_title.bundle",
-      "fileHash": "22f76161505813e4b9613365ec4629c8"
+      "fileHash": "cf9ae11ad72bb1708a9a03504fe4a08c"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_achieve_icon_0.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/eabf2fcee478e7aac7106a141dc0c290",
@@ -15517,9 +15562,9 @@
       "fileHash": "426ef49f95417ee827b4ae4c260db779"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_achieve_icon_4.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6b60492371ca117d70b0c822c93b0a76",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/855f15e78ceb7ebb9a03bab92c45788b",
       "localBasename": "defaultpackage_assets_art_ui_assets_achieve_icon_4.bundle.bundle",
-      "fileHash": "6b60492371ca117d70b0c822c93b0a76"
+      "fileHash": "855f15e78ceb7ebb9a03bab92c45788b"
     },
     "DefaultPackage/art_ui_mainstoryline_image_chapterstagepic": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a6d5a8440eff7586eb6fe7afd86e32c9",
@@ -15572,9 +15617,9 @@
       "fileHash": "fb4db07b3301c1de3debe4c23d9d4a38"
     },
     "DefaultPackage/defaultpackage_assets_art_ui_assets_effecticon_5.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b7d4fcda108dbe90b20cb5fbbaf9e465",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/75a2f3d8fdc6025fd25343198051b2ae",
       "localBasename": "defaultpackage_assets_art_ui_assets_effecticon_5.bundle.bundle",
-      "fileHash": "b7d4fcda108dbe90b20cb5fbbaf9e465"
+      "fileHash": "75a2f3d8fdc6025fd25343198051b2ae"
     },
     "DefaultPackage/art_ui_hpframe_1": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/400bb2200b2fa6a6d50b63a4139dfddb",
@@ -21977,9 +22022,9 @@
       "fileHash": "0cdfb1b905757a2ad9bf924c02a2507e"
     },
     "DefaultPackage/game_scenes_scene_sc_spaceship": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/79be2e8621cf30193c5598bf1d64691f",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b8aa50758a162d3c79f7cda384880403",
       "localBasename": "game_scenes_scene_sc_spaceship.bundle",
-      "fileHash": "79be2e8621cf30193c5598bf1d64691f"
+      "fileHash": "b8aa50758a162d3c79f7cda384880403"
     },
     "DefaultPackage/game_scenes_sumobattle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0bea084d7fcba63ed389050f5124ed96",
@@ -21991,21 +22036,6 @@
       "localBasename": "game_roomdata.bundle",
       "fileHash": "de6bb1c5915c976c0ef3291f7f7782ff"
     },
-    "DefaultPackage/game_ui_17sfreemintmark": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/71d94847f9feec114c74693788905465",
-      "localBasename": "game_ui_17sfreemintmark.bundle",
-      "fileHash": "71d94847f9feec114c74693788905465"
-    },
-    "DefaultPackage/game_ui_17thanniversarygiftpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0edfa62525fdd64b6ab20022207c4d33",
-      "localBasename": "game_ui_17thanniversarygiftpanel.bundle",
-      "fileHash": "0edfa62525fdd64b6ab20022207c4d33"
-    },
-    "DefaultPackage/game_ui_17thanniversaryperkspanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5e14648565215bc4abc5738714776093",
-      "localBasename": "game_ui_17thanniversaryperkspanel.bundle",
-      "fileHash": "5e14648565215bc4abc5738714776093"
-    },
     "DefaultPackage/game_ui_17vipmintgift": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d132cc8739361be6267ea1d5d4e005e2",
       "localBasename": "game_ui_17vipmintgift.bundle",
@@ -22015,16 +22045,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f9dfdb0a746ef859e9ed7f710ff023a7",
       "localBasename": "game_ui_17years.bundle",
       "fileHash": "f9dfdb0a746ef859e9ed7f710ff023a7"
-    },
-    "DefaultPackage/game_ui_2026nationaldayperkspanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/81f595161dfa3e82b63ea40e4cb23c92",
-      "localBasename": "game_ui_2026nationaldayperkspanel.bundle",
-      "fileHash": "81f595161dfa3e82b63ea40e4cb23c92"
-    },
-    "DefaultPackage/game_ui_2026yearendlivereservation": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7707a3f7f7b2771d5e74d6e5ad6a6249",
-      "localBasename": "game_ui_2026yearendlivereservation.bundle",
-      "fileHash": "7707a3f7f7b2771d5e74d6e5ad6a6249"
     },
     "DefaultPackage/game_ui_achieve": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8ae029614d98dd91fc2f8bcc2011e93a",
@@ -22052,14 +22072,14 @@
       "fileHash": "66cb9cf3d93a56a394dddc06ee411f9d"
     },
     "DefaultPackage/game_ui_activitylistpreview": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6b477cf9e08b7c157865cd96fb2d4a50",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c86a9ed52efa7cdeb33e5cb11aad952c",
       "localBasename": "game_ui_activitylistpreview.bundle",
-      "fileHash": "6b477cf9e08b7c157865cd96fb2d4a50"
+      "fileHash": "c86a9ed52efa7cdeb33e5cb11aad952c"
     },
     "DefaultPackage/game_ui_adastra": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b15091c3400dd6ad012a69a10c877c6a",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7fd917eb4ce8e7233c70e02e5665bebb",
       "localBasename": "game_ui_adastra.bundle",
-      "fileHash": "b15091c3400dd6ad012a69a10c877c6a"
+      "fileHash": "7fd917eb4ce8e7233c70e02e5665bebb"
     },
     "DefaultPackage/game_ui_adastraactivity": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/623d55d2672217c8b909be52bcd7b544",
@@ -22171,11 +22191,6 @@
       "localBasename": "game_ui_apeironia_2_game.bundle",
       "fileHash": "ceb5893ecba4a98d276518714e9ff1b6"
     },
-    "DefaultPackage/game_ui_aprilfoolsdayskinwarmpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e03117dacceb0a8326ca2c5c434e580d",
-      "localBasename": "game_ui_aprilfoolsdayskinwarmpanel.bundle",
-      "fileHash": "e03117dacceb0a8326ca2c5c434e580d"
-    },
     "DefaultPackage/game_ui_aresalliance": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e4b24bc670b6cca38b39d1f3cf3f1732",
       "localBasename": "game_ui_aresalliance.bundle",
@@ -22192,9 +22207,9 @@
       "fileHash": "1e934c5b102e55990d1d6c3a975ce509"
     },
     "DefaultPackage/game_ui_assiyaheroactivity": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7df736d670af9e03aed5d2f89b61ac78",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0e6382e2de4de9b56e999592ba6559f1",
       "localBasename": "game_ui_assiyaheroactivity.bundle",
-      "fileHash": "7df736d670af9e03aed5d2f89b61ac78"
+      "fileHash": "0e6382e2de4de9b56e999592ba6559f1"
     },
     "DefaultPackage/game_ui_attributegenerationchipcenter": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7032246ad0ad7ceccd8e97b434ca2e79",
@@ -22222,9 +22237,9 @@
       "fileHash": "54e8bba7dcbb404063a5becdf4a88956"
     },
     "DefaultPackage/game_ui_autocard": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0a8f1589013706da3bf2f02531d866bd",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/54d0b5c6b001a52be5a7164c7f198731",
       "localBasename": "game_ui_autocard.bundle",
-      "fileHash": "0a8f1589013706da3bf2f02531d866bd"
+      "fileHash": "54d0b5c6b001a52be5a7164c7f198731"
     },
     "DefaultPackage/game_ui_autocard_playback": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0cfaf9773fc22b590c61e4552b46599f",
@@ -22282,9 +22297,9 @@
       "fileHash": "a09cd0f4528fabc9406529cf8267847b"
     },
     "DefaultPackage/game_ui_autocardcollectionbook": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/20c7efce2dc25132511dbfdc8db4a915",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/81a61bbc686c3caf96f3e900c4ee761f",
       "localBasename": "game_ui_autocardcollectionbook.bundle",
-      "fileHash": "20c7efce2dc25132511dbfdc8db4a915"
+      "fileHash": "81a61bbc686c3caf96f3e900c4ee761f"
     },
     "DefaultPackage/game_ui_autocardcollectionhreo": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4adab74c3ca112929097cac6678733e1",
@@ -22292,9 +22307,9 @@
       "fileHash": "4adab74c3ca112929097cac6678733e1"
     },
     "DefaultPackage/game_ui_autocarddeck": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9a7ed13f51696a7aece3af6a24c4d863",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d964cc8aa74dd5671c92ad1b27865c6e",
       "localBasename": "game_ui_autocarddeck.bundle",
-      "fileHash": "9a7ed13f51696a7aece3af6a24c4d863"
+      "fileHash": "d964cc8aa74dd5671c92ad1b27865c6e"
     },
     "DefaultPackage/game_ui_autocarddiduo": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/634766f18d59e07fb9b53bb0860851ec",
@@ -22327,14 +22342,9 @@
       "fileHash": "9ac451729a0e8bd3e8467d6901123857"
     },
     "DefaultPackage/game_ui_autocardhandbook": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0f4aa061b22994314219d84b8f14f219",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0941132cfec48fc94c1c7fb70a339cb5",
       "localBasename": "game_ui_autocardhandbook.bundle",
-      "fileHash": "0f4aa061b22994314219d84b8f14f219"
-    },
-    "DefaultPackage/game_ui_autocardhandbookentrancepanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9f4cba65bd76f9c24b3973864951548f",
-      "localBasename": "game_ui_autocardhandbookentrancepanel.bundle",
-      "fileHash": "9f4cba65bd76f9c24b3973864951548f"
+      "fileHash": "0941132cfec48fc94c1c7fb70a339cb5"
     },
     "DefaultPackage/game_ui_autocardinvitation": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4f47e18300284f4545c3571925e094d7",
@@ -22391,11 +22401,6 @@
       "localBasename": "game_ui_autocardsubscribe.bundle",
       "fileHash": "f23fcc7d961261413f8567da0cf99b3f"
     },
-    "DefaultPackage/game_ui_autocardxuanwu": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2bc0b78897775b851c09bd9ad89e31f5",
-      "localBasename": "game_ui_autocardxuanwu.bundle",
-      "fileHash": "2bc0b78897775b851c09bd9ad89e31f5"
-    },
     "DefaultPackage/game_ui_autovideo": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f0a55987f63d940423ce4fad6a0c4c91",
       "localBasename": "game_ui_autovideo.bundle",
@@ -22426,15 +22431,10 @@
       "localBasename": "game_ui_bagtoweractivity.bundle",
       "fileHash": "ed36cc887eb5fae0ecbb39c6c3bcba59"
     },
-    "DefaultPackage/game_ui_bargainkingmainpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ed297af6b41bd8b08f4d2cd54d0ce737",
-      "localBasename": "game_ui_bargainkingmainpanel.bundle",
-      "fileHash": "ed297af6b41bd8b08f4d2cd54d0ce737"
-    },
     "DefaultPackage/game_ui_basemenucompoent": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3e4a0a21cf2e357ec01aaf9e84f05b0b",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/29eeaaa56582847ceba6638c13eed07c",
       "localBasename": "game_ui_basemenucompoent.bundle",
-      "fileHash": "3e4a0a21cf2e357ec01aaf9e84f05b0b"
+      "fileHash": "29eeaaa56582847ceba6638c13eed07c"
     },
     "DefaultPackage/game_ui_battle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/bcc15a83d646c1f2429075eb644de577",
@@ -22477,9 +22477,9 @@
       "fileHash": "37e6f047dcb939f88b154d1611ba4b41"
     },
     "DefaultPackage/game_ui_bmdwsaruikaactivitycenter": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/666c9ea8b88899ae809412f64cd67475",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/49155f601c912b1e2169b10877275b30",
       "localBasename": "game_ui_bmdwsaruikaactivitycenter.bundle",
-      "fileHash": "666c9ea8b88899ae809412f64cd67475"
+      "fileHash": "49155f601c912b1e2169b10877275b30"
     },
     "DefaultPackage/game_ui_bmdwsaruikamainpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/85c2513912eda8c1355a7d8c51de5d73",
@@ -22516,11 +22516,6 @@
       "localBasename": "game_ui_brutesorensen.bundle",
       "fileHash": "8014438249804a8962bcbba1901f67ad"
     },
-    "DefaultPackage/game_ui_bubbleactivity": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3edd907e938c45e1015e0f28eab8ea4e",
-      "localBasename": "game_ui_bubbleactivity.bundle",
-      "fileHash": "3edd907e938c45e1015e0f28eab8ea4e"
-    },
     "DefaultPackage/game_ui_buymicard": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/18031a2ff01f29a385b4a0c924369cb8",
       "localBasename": "game_ui_buymicard.bundle",
@@ -22542,9 +22537,9 @@
       "fileHash": "8be1dbc55a1dc61fa74204d9640620e7"
     },
     "DefaultPackage/game_ui_cangyuecomplete": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3df40f075fdca3d851deacb041915d96",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7aa94a194081fb8a46757a8d6f73a4fa",
       "localBasename": "game_ui_cangyuecomplete.bundle",
-      "fileHash": "3df40f075fdca3d851deacb041915d96"
+      "fileHash": "7aa94a194081fb8a46757a8d6f73a4fa"
     },
     "DefaultPackage/game_ui_cassiusspecialtraining": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e7d87f9aab05711e168d3c3a30fd8306",
@@ -22571,11 +22566,6 @@
       "localBasename": "game_ui_cdkey.bundle",
       "fileHash": "c7ff737dde73306ead071e5d805044c2"
     },
-    "DefaultPackage/game_ui_centralplains": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/bfc83b1cc13db6cc2d104fc26f28b029",
-      "localBasename": "game_ui_centralplains.bundle",
-      "fileHash": "bfc83b1cc13db6cc2d104fc26f28b029"
-    },
     "DefaultPackage/game_ui_chaosmagiceyejerezcneter": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/98fa35c2b7fe7d661aad9f758e3c0939",
       "localBasename": "game_ui_chaosmagiceyejerezcneter.bundle",
@@ -22595,11 +22585,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/35b19c5212819641cdc1669d67150eff",
       "localBasename": "game_ui_chaostias.bundle",
       "fileHash": "35b19c5212819641cdc1669d67150eff"
-    },
-    "DefaultPackage/game_ui_chaosuanskinmegapanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/48ef24e6c03354dc69e2b6a6358a5c38",
-      "localBasename": "game_ui_chaosuanskinmegapanel.bundle",
-      "fileHash": "48ef24e6c03354dc69e2b6a6358a5c38"
     },
     "DefaultPackage/game_ui_chaoticblake": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/82550727820bbf835ba44d4c484cfafc",
@@ -22635,11 +22620,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e9b2b3b4a317e82006798f4d7bbceaac",
       "localBasename": "game_ui_claudiusskinpanel.bundle",
       "fileHash": "e9b2b3b4a317e82006798f4d7bbceaac"
-    },
-    "DefaultPackage/game_ui_clicksfpsactivity": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/237f290b4a80c2305d5e7ca927f389ca",
-      "localBasename": "game_ui_clicksfpsactivity.bundle",
-      "fileHash": "237f290b4a80c2305d5e7ca927f389ca"
     },
     "DefaultPackage/game_ui_colderevolution": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e897356e867db3719ed66d505b11968e",
@@ -22690,11 +22670,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/906bc70444fa0ee78d03f4239e75787a",
       "localBasename": "game_ui_crewhandbook.bundle",
       "fileHash": "906bc70444fa0ee78d03f4239e75787a"
-    },
-    "DefaultPackage/game_ui_csdwmainpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0b598ff415f78ebb26b216bae0695a47",
-      "localBasename": "game_ui_csdwmainpanel.bundle",
-      "fileHash": "0b598ff415f78ebb26b216bae0695a47"
     },
     "DefaultPackage/game_ui_cyrenaicaactivity": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/07185a0e7251737278bd9be2ca9b5d4d",
@@ -22822,9 +22797,9 @@
       "fileHash": "284ad14d49d23074eb56c638c9efa4b7"
     },
     "DefaultPackage/game_ui_epictreasure": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6e87fe6f24ae6beb2ecbdb8586a356ff",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a0c710dbbb757128fe0cd770b8ee1f70",
       "localBasename": "game_ui_epictreasure.bundle",
-      "fileHash": "6e87fe6f24ae6beb2ecbdb8586a356ff"
+      "fileHash": "a0c710dbbb757128fe0cd770b8ee1f70"
     },
     "DefaultPackage/game_ui_evaluatepanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b0a28903cf8a82d808ec89fda7275b40",
@@ -22861,11 +22836,6 @@
       "localBasename": "game_ui_exploreyuris.bundle",
       "fileHash": "899b79d4fe2f15b8803d285283bbb1a4"
     },
-    "DefaultPackage/game_ui_explorezhongyuancursus": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c41f5316f3f41f042e959b3668255f81",
-      "localBasename": "game_ui_explorezhongyuancursus.bundle",
-      "fileHash": "c41f5316f3f41f042e959b3668255f81"
-    },
     "DefaultPackage/game_ui_explorezizaitian": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b07a5a8d3cc1667771681b13d4c54e9b",
       "localBasename": "game_ui_explorezizaitian.bundle",
@@ -22886,20 +22856,10 @@
       "localBasename": "game_ui_fairylandgame.bundle",
       "fileHash": "f0472d182974b2248eed8d8fe4b4e0c3"
     },
-    "DefaultPackage/game_ui_farskyfallingstagemain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/03c876f466c8b82ed65e780686dccd28",
-      "localBasename": "game_ui_farskyfallingstagemain.bundle",
-      "fileHash": "03c876f466c8b82ed65e780686dccd28"
-    },
     "DefaultPackage/game_ui_feiliangcompletemainpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/fafb4e1d90f75040ff70f7ba1685e6f5",
       "localBasename": "game_ui_feiliangcompletemainpanel.bundle",
       "fileHash": "fafb4e1d90f75040ff70f7ba1685e6f5"
-    },
-    "DefaultPackage/game_ui_fifteenyearsigncenterpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ebe4bcb8b4b0077e7cd2455153f65ec1",
-      "localBasename": "game_ui_fifteenyearsigncenterpanel.bundle",
-      "fileHash": "ebe4bcb8b4b0077e7cd2455153f65ec1"
     },
     "DefaultPackage/game_ui_fightlab": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/880b13385c13a8642d3ef1c82934cebb",
@@ -22907,19 +22867,14 @@
       "fileHash": "880b13385c13a8642d3ef1c82934cebb"
     },
     "DefaultPackage/game_ui_fightshark": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/06e570a72bd0caff246645e0bc349ecd",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c51b6750d2cd5b527b2906576b91d87e",
       "localBasename": "game_ui_fightshark.bundle",
-      "fileHash": "06e570a72bd0caff246645e0bc349ecd"
+      "fileHash": "c51b6750d2cd5b527b2906576b91d87e"
     },
     "DefaultPackage/game_ui_fightworldbosszacks": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/85d21e04001af257f480d9d6c6d7c5da",
       "localBasename": "game_ui_fightworldbosszacks.bundle",
       "fileHash": "85d21e04001af257f480d9d6c6d7c5da"
-    },
-    "DefaultPackage/game_ui_finddifferentgamemain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d37bdaa5bc41403d92171eca5f93c654",
-      "localBasename": "game_ui_finddifferentgamemain.bundle",
-      "fileHash": "d37bdaa5bc41403d92171eca5f93c654"
     },
     "DefaultPackage/game_ui_firstpay": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c9465e7bf3457056d51cf65d23de52ac",
@@ -22955,11 +22910,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/144347de521b0b94a282bf145cf86620",
       "localBasename": "game_ui_fournineplusmine.bundle",
       "fileHash": "144347de521b0b94a282bf145cf86620"
-    },
-    "DefaultPackage/game_ui_fourspiritsactivity": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3aa8ed70f4b129d3f3537a9f1177849e",
-      "localBasename": "game_ui_fourspiritsactivity.bundle",
-      "fileHash": "3aa8ed70f4b129d3f3537a9f1177849e"
     },
     "DefaultPackage/game_ui_fourteenyearsign": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/007c48bf388f2da14d9f12125487e904",
@@ -23021,16 +22971,6 @@
       "localBasename": "game_ui_getautomatedai.bundle",
       "fileHash": "0e90b3faefd82652e22f74c24c2fa71d"
     },
-    "DefaultPackage/game_ui_getblgdpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cf045e01cde33a0ac179e5499e14c483",
-      "localBasename": "game_ui_getblgdpanel.bundle",
-      "fileHash": "cf045e01cde33a0ac179e5499e14c483"
-    },
-    "DefaultPackage/game_ui_getblgdpanelalert": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6db2d715181c7ee14caad8660faa7944",
-      "localBasename": "game_ui_getblgdpanelalert.bundle",
-      "fileHash": "6db2d715181c7ee14caad8660faa7944"
-    },
     "DefaultPackage/game_ui_getblglcenter": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9e8161c5daa44940e54f936b597fdbc6",
       "localBasename": "game_ui_getblglcenter.bundle",
@@ -23067,9 +23007,9 @@
       "fileHash": "9b121bd144d2aea9fe7ab3e5eff05788"
     },
     "DefaultPackage/game_ui_getfl": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d0bfbf88a20c5e0741a26e4276538928",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2cfcaf8c330e35367c125068746aaf50",
       "localBasename": "game_ui_getfl.bundle",
-      "fileHash": "d0bfbf88a20c5e0741a26e4276538928"
+      "fileHash": "2cfcaf8c330e35367c125068746aaf50"
     },
     "DefaultPackage/game_ui_getgkpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/16f505a2f4624aed3f13998ef455f261",
@@ -23082,14 +23022,24 @@
       "fileHash": "6e32057eea71dd067fa34233ed6bfafa"
     },
     "DefaultPackage/game_ui_getglwmain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/73692ba1c3f6a49590b42800294c5e13",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/730fd15cf62394355621620a6326aab8",
       "localBasename": "game_ui_getglwmain.bundle",
-      "fileHash": "73692ba1c3f6a49590b42800294c5e13"
+      "fileHash": "730fd15cf62394355621620a6326aab8"
     },
     "DefaultPackage/game_ui_gethdmzmain": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7005a6ddbba9e2bda66cc78fc446e5b7",
       "localBasename": "game_ui_gethdmzmain.bundle",
       "fileHash": "7005a6ddbba9e2bda66cc78fc446e5b7"
+    },
+    "DefaultPackage/game_ui_gethhjscenter": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/aeced586e22cb2c9f0fd1d01529f32e5",
+      "localBasename": "game_ui_gethhjscenter.bundle",
+      "fileHash": "aeced586e22cb2c9f0fd1d01529f32e5"
+    },
+    "DefaultPackage/game_ui_gethhjsmain": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/97eea395ec83d8658b8e72ad916738c9",
+      "localBasename": "game_ui_gethhjsmain.bundle",
+      "fileHash": "97eea395ec83d8658b8e72ad916738c9"
     },
     "DefaultPackage/game_ui_gethjjscenter": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/eae85030bcc2150b9e9ceb8110c20082",
@@ -23391,11 +23341,6 @@
       "localBasename": "game_ui_helpinggodpet.bundle",
       "fileHash": "955562bb6582c00cd803410b42135ee7"
     },
-    "DefaultPackage/game_ui_henantravelsubsidy": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e78433a813884fc8c56048dacd4ba092",
-      "localBasename": "game_ui_henantravelsubsidy.bundle",
-      "fileHash": "e78433a813884fc8c56048dacd4ba092"
-    },
     "DefaultPackage/game_ui_hhlandmain": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8228d05c8066212ca8a9df6764f3c455",
       "localBasename": "game_ui_hhlandmain.bundle",
@@ -23405,16 +23350,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dc74756ce8c6bce44f86be7885a279a6",
       "localBasename": "game_ui_hidemovesshop.bundle",
       "fileHash": "dc74756ce8c6bce44f86be7885a279a6"
-    },
-    "DefaultPackage/game_ui_hnldjumppanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/efe8f28575b7715a07e5682ba39b367c",
-      "localBasename": "game_ui_hnldjumppanel.bundle",
-      "fileHash": "efe8f28575b7715a07e5682ba39b367c"
-    },
-    "DefaultPackage/game_ui_hnldmainpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/df092457e88e1b7c1146910133b049bb",
-      "localBasename": "game_ui_hnldmainpanel.bundle",
-      "fileHash": "df092457e88e1b7c1146910133b049bb"
     },
     "DefaultPackage/game_ui_holycassius": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/032d542794d2a24fba87b6dfbd0fb795",
@@ -23460,11 +23395,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/97d888a5affe9ba3a2fbfa204177fbf3",
       "localBasename": "game_ui_holywarcompletebody.bundle",
       "fileHash": "97d888a5affe9ba3a2fbfa204177fbf3"
-    },
-    "DefaultPackage/game_ui_huanbackmain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/83bfc54520b14e393d82a4ce5907d116",
-      "localBasename": "game_ui_huanbackmain.bundle",
-      "fileHash": "83bfc54520b14e393d82a4ce5907d116"
     },
     "DefaultPackage/game_ui_hunditianxundaomainpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/1fad150ee2a736a4addd304afdb14aed",
@@ -23515,11 +23445,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f912cc8c8933dcbe722d6d2e8e2ec9bb",
       "localBasename": "game_ui_itemwarehouse.bundle",
       "fileHash": "f912cc8c8933dcbe722d6d2e8e2ec9bb"
-    },
-    "DefaultPackage/game_ui_jiaguwengame": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8a9d66f00581a352c30bd945806be8a9",
-      "localBasename": "game_ui_jiaguwengame.bundle",
-      "fileHash": "8a9d66f00581a352c30bd945806be8a9"
     },
     "DefaultPackage/game_ui_jianbimecha": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/061ef51073806aa17f36b5794da4bc20",
@@ -23831,6 +23756,11 @@
       "localBasename": "game_ui_mfla.bundle",
       "fileHash": "3f61624390ff00aff361eca99d4e5181"
     },
+    "DefaultPackage/game_ui_mhwtlegendskinsellpanel": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/61ca8367070d1996788cd95cb8bee257",
+      "localBasename": "game_ui_mhwtlegendskinsellpanel.bundle",
+      "fileHash": "61ca8367070d1996788cd95cb8bee257"
+    },
     "DefaultPackage/game_ui_midautumnskinreturnsell": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f2eb17405ba9d4c24a3f3b95e98bc444",
       "localBasename": "game_ui_midautumnskinreturnsell.bundle",
@@ -24037,9 +23967,9 @@
       "fileHash": "372ab412aed38d536b2f97102a8d0b9c"
     },
     "DefaultPackage/game_ui_numbergame": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5ffd85a4acecc7ba9ef7ec0ba555be6b",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a9a1225c520cd4513579362f7bf18f00",
       "localBasename": "game_ui_numbergame.bundle",
-      "fileHash": "5ffd85a4acecc7ba9ef7ec0ba555be6b"
+      "fileHash": "a9a1225c520cd4513579362f7bf18f00"
     },
     "DefaultPackage/game_ui_oceanplanet": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/55fb618df12ccb4debfa9521fb00d3ec",
@@ -24202,9 +24132,9 @@
       "fileHash": "4aa066a0e8e03c6425532380212792d2"
     },
     "DefaultPackage/game_ui_petawakemain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d403ad63141cab9e33c16fbc6b7f80e2",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7666767df98b3cc8a78e0e5bfed13b99",
       "localBasename": "game_ui_petawakemain.bundle",
-      "fileHash": "d403ad63141cab9e33c16fbc6b7f80e2"
+      "fileHash": "7666767df98b3cc8a78e0e5bfed13b99"
     },
     "DefaultPackage/game_ui_petbag": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9cb2e19b155f60e721a35b6e2a5b52e0",
@@ -24225,6 +24155,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/43061031ce3afa34256317f054961a49",
       "localBasename": "game_ui_petcompetitorinfo.bundle",
       "fileHash": "43061031ce3afa34256317f054961a49"
+    },
+    "DefaultPackage/game_ui_petdictionaryactivity": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/73a918f2c664ea39448605c45d9c9768",
+      "localBasename": "game_ui_petdictionaryactivity.bundle",
+      "fileHash": "73a918f2c664ea39448605c45d9c9768"
     },
     "DefaultPackage/game_ui_peteffect": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5ccc6e83c63748ce6bca11c5a7d83364",
@@ -24282,9 +24217,9 @@
       "fileHash": "c350dd8cce8ad57e1d8396615b2bd410"
     },
     "DefaultPackage/game_ui_petsalehyy": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2681fa518a54cb52144371f8cbbca7f5",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/294994ab0e3a4d32a8af0bdcd3f59c32",
       "localBasename": "game_ui_petsalehyy.bundle",
-      "fileHash": "2681fa518a54cb52144371f8cbbca7f5"
+      "fileHash": "294994ab0e3a4d32a8af0bdcd3f59c32"
     },
     "DefaultPackage/game_ui_petskilldisplaypop": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0752b8538ff120255b93168a70fd1ac0",
@@ -24495,11 +24430,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/69a1b4dc7d7364d0030f71ef17dc54ae",
       "localBasename": "game_ui_qtetimelinescene.bundle",
       "fileHash": "69a1b4dc7d7364d0030f71ef17dc54ae"
-    },
-    "DefaultPackage/game_ui_qxp0605": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7bc8f56bd2099bf99e0b1fab84121d6c",
-      "localBasename": "game_ui_qxp0605.bundle",
-      "fileHash": "7bc8f56bd2099bf99e0b1fab84121d6c"
     },
     "DefaultPackage/game_ui_qxptgbanner0327": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4bd47e07ba4123b84211f918363a370c",
@@ -24722,9 +24652,9 @@
       "fileHash": "f5b2c8b6da29e23465a97bf497770e08"
     },
     "DefaultPackage/game_ui_sglsuppanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/be55efe14a53cada40d140a3cc66b446",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/68c07c78ca7e74fad69a7b663c555701",
       "localBasename": "game_ui_sglsuppanel.bundle",
-      "fileHash": "be55efe14a53cada40d140a3cc66b446"
+      "fileHash": "68c07c78ca7e74fad69a7b663c555701"
     },
     "DefaultPackage/game_ui_sharkmouthcleaning": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/38f308c4f882bb61436b2d77de829201",
@@ -24816,11 +24746,6 @@
       "localBasename": "game_ui_signinactivitypopuppanel.bundle",
       "fileHash": "53d837da6906eea5b7a90de8db4b15ae"
     },
-    "DefaultPackage/game_ui_signinrewardstarbeanpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f8a5e527ac46b5b26f01654fff3d0a4d",
-      "localBasename": "game_ui_signinrewardstarbeanpanel.bundle",
-      "fileHash": "f8a5e527ac46b5b26f01654fff3d0a4d"
-    },
     "DefaultPackage/game_ui_simoyadismegaactivity": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ca0ef3262b81676863dea34615b7380a",
       "localBasename": "game_ui_simoyadismegaactivity.bundle",
@@ -24860,26 +24785,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/585405d69cbe535c2e1ceecb8415dfe3",
       "localBasename": "game_ui_sixteenthmarksell.bundle",
       "fileHash": "585405d69cbe535c2e1ceecb8415dfe3"
-    },
-    "DefaultPackage/game_ui_sixthousandcelebration": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3838345366d737050d04930e782a6e02",
-      "localBasename": "game_ui_sixthousandcelebration.bundle",
-      "fileHash": "3838345366d737050d04930e782a6e02"
-    },
-    "DefaultPackage/game_ui_sixthousandcelebration2": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/965147a2bda3f3b8186139215a69bc41",
-      "localBasename": "game_ui_sixthousandcelebration2.bundle",
-      "fileHash": "965147a2bda3f3b8186139215a69bc41"
-    },
-    "DefaultPackage/game_ui_sixthousandcelebration3": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2f0dc88af90530061c080ac075df9d3d",
-      "localBasename": "game_ui_sixthousandcelebration3.bundle",
-      "fileHash": "2f0dc88af90530061c080ac075df9d3d"
-    },
-    "DefaultPackage/game_ui_sixthousandcelebration4": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/79faee2db3b468dc2642845fe071011d",
-      "localBasename": "game_ui_sixthousandcelebration4.bundle",
-      "fileHash": "79faee2db3b468dc2642845fe071011d"
     },
     "DefaultPackage/game_ui_sixthousandcelebrationmainpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4529381df0c43e639222a91998586355",
@@ -24921,6 +24826,11 @@
       "localBasename": "game_ui_soulemperornewskinpanel.bundle",
       "fileHash": "e89c440a20ab426addcb716854e79a57"
     },
+    "DefaultPackage/game_ui_soulguidetoseaentrypanel": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d2ed48f5afb24be6109db903fa1704e0",
+      "localBasename": "game_ui_soulguidetoseaentrypanel.bundle",
+      "fileHash": "d2ed48f5afb24be6109db903fa1704e0"
+    },
     "DefaultPackage/game_ui_spacecraftmanual": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b8881a6fcae10644ca030f66b39b4c12",
       "localBasename": "game_ui_spacecraftmanual.bundle",
@@ -24956,20 +24866,10 @@
       "localBasename": "game_ui_staraiouliyamainactivity.bundle",
       "fileHash": "50eebc822d9a86503e6cad978719083e"
     },
-    "DefaultPackage/game_ui_staraiouskinmegapanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6bc80d1bd4b0690838f74c9c2f234ce6",
-      "localBasename": "game_ui_staraiouskinmegapanel.bundle",
-      "fileHash": "6bc80d1bd4b0690838f74c9c2f234ce6"
-    },
-    "DefaultPackage/game_ui_starbeanpraemium": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/0c154deabd436d52f78b57963d86ae96",
-      "localBasename": "game_ui_starbeanpraemium.bundle",
-      "fileHash": "0c154deabd436d52f78b57963d86ae96"
-    },
     "DefaultPackage/game_ui_starbeanshopenterpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/fc91668878b64ebe8562a26a7f124e7b",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d9318fb9032508f72797d3c594e49912",
       "localBasename": "game_ui_starbeanshopenterpanel.bundle",
-      "fileHash": "fc91668878b64ebe8562a26a7f124e7b"
+      "fileHash": "d9318fb9032508f72797d3c594e49912"
     },
     "DefaultPackage/game_ui_stardiamondshopentrypanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7395645f27fb1d726f6e89b6ef142e2c",
@@ -25010,6 +24910,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/bef1dec77c7fb9960786975985d54407",
       "localBasename": "game_ui_stgstage.bundle",
       "fileHash": "bef1dec77c7fb9960786975985d54407"
+    },
+    "DefaultPackage/game_ui_stiamegapanel": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/710ef12ff67b2846bd39a3d761f43f9d",
+      "localBasename": "game_ui_stiamegapanel.bundle",
+      "fileHash": "710ef12ff67b2846bd39a3d761f43f9d"
     },
     "DefaultPackage/game_ui_story2027yearsummon": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d6ce179a28abf60f0a239ba57c2faf9a",
@@ -25166,11 +25071,6 @@
       "localBasename": "game_ui_towerofcouragepanel.bundle",
       "fileHash": "c752d83275d6eb343902110d1f5d0e39"
     },
-    "DefaultPackage/game_ui_traingame": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/348a9702bc6b05822375898288c8741a",
-      "localBasename": "game_ui_traingame.bundle",
-      "fileHash": "348a9702bc6b05822375898288c8741a"
-    },
     "DefaultPackage/game_ui_transtycooncover": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3f5c4e9adf04f8a5169f935da5cbdb30",
       "localBasename": "game_ui_transtycooncover.bundle",
@@ -25192,9 +25092,9 @@
       "fileHash": "e14b13c5e6443a7b8f9c1bdef6c53ced"
     },
     "DefaultPackage/game_ui_turnofluckskinactivitypanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/22ab158a41f8fd4e4d3936e247f41704",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d192e9c156bfe4f924d7b0cd8abc477c",
       "localBasename": "game_ui_turnofluckskinactivitypanel.bundle",
-      "fileHash": "22ab158a41f8fd4e4d3936e247f41704"
+      "fileHash": "d192e9c156bfe4f924d7b0cd8abc477c"
     },
     "DefaultPackage/game_ui_ugcbanner1009": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/65518c852c7558f522d156aed50fc990",
@@ -25352,9 +25252,9 @@
       "fileHash": "0531820651e3072c07dbb29b2b1a1f8c"
     },
     "DefaultPackage/game_ui_weeklyupdateguidelines": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/79878118322c2d77b46ebc9bfdfb9490",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/632fd8541b38c182a115e8b3b6dc4cdd",
       "localBasename": "game_ui_weeklyupdateguidelines.bundle",
-      "fileHash": "79878118322c2d77b46ebc9bfdfb9490"
+      "fileHash": "632fd8541b38c182a115e8b3b6dc4cdd"
     },
     "DefaultPackage/game_ui_weiskinactivity": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4374f02153078959a62eeafaa67463e1",
@@ -25465,6 +25365,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/da6fdcfd9c1ac4ae862345e1fef6f6eb",
       "localBasename": "game_ui_yearvip2026reserve.bundle",
       "fileHash": "da6fdcfd9c1ac4ae862345e1fef6f6eb"
+    },
+    "DefaultPackage/game_ui_yearvip2026‌partinggift": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2a4b37710bcab1af7b37cb2c4f231991",
+      "localBasename": "game_ui_yearvip2026‌partinggift.bundle",
+      "fileHash": "2a4b37710bcab1af7b37cb2c4f231991"
     },
     "DefaultPackage/game_ui_yifupvelevel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7933a2c0472cd84b449b0cc2e420ed9c",
@@ -27151,20 +27056,10 @@
       "localBasename": "settings.bundle",
       "fileHash": "2785f0764690957b15792166db55350f"
     },
-    "DefaultPackage/game_bg_static_17thanniversarygiftpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/27f679d0b99d6fb2db96f145cb4b33a6",
-      "localBasename": "game_bg_static_17thanniversarygiftpanel.bundle",
-      "fileHash": "27f679d0b99d6fb2db96f145cb4b33a6"
-    },
     "DefaultPackage/game_bg_static_ancientthreemainpets": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2f71f62ee9dcf9cb3de537d24ad87775",
       "localBasename": "game_bg_static_ancientthreemainpets.bundle",
       "fileHash": "2f71f62ee9dcf9cb3de537d24ad87775"
-    },
-    "DefaultPackage/game_bg_static_aprilfoolsdayskinwarmpanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/3638026734d9f5e76dde51d691a96801",
-      "localBasename": "game_bg_static_aprilfoolsdayskinwarmpanel.bundle",
-      "fileHash": "3638026734d9f5e76dde51d691a96801"
     },
     "DefaultPackage/game_bg_static_atuocardpublicity": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b30eb5ba8007e5321c6737b10d31044c",
@@ -27196,11 +27091,6 @@
       "localBasename": "game_bg_static_autocardcollectionhreo.bundle",
       "fileHash": "0e15781a379b973449da4f24f1445b1e"
     },
-    "DefaultPackage/game_bg_static_autocardhandbookentrancepanel": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e466fe2e6ded2bb12d3bff620370db2f",
-      "localBasename": "game_bg_static_autocardhandbookentrancepanel.bundle",
-      "fileHash": "e466fe2e6ded2bb12d3bff620370db2f"
-    },
     "DefaultPackage/game_bg_static_autocarditemaward": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dfe3e4e95a067a5c324707058fefbf0c",
       "localBasename": "game_bg_static_autocarditemaward.bundle",
@@ -27230,11 +27120,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d5ce26e274c6755719f6f7d0a0730b42",
       "localBasename": "game_bg_static_bmzh.bundle",
       "fileHash": "d5ce26e274c6755719f6f7d0a0730b42"
-    },
-    "DefaultPackage/game_bg_static_centralplains": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8fbe8193b9c2aa167152f47b8655a7ac",
-      "localBasename": "game_bg_static_centralplains.bundle",
-      "fileHash": "8fbe8193b9c2aa167152f47b8655a7ac"
     },
     "DefaultPackage/game_bg_static_chaosmagiceyejerez": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/96139a3ba59e814d907490c9f5450d0f",
@@ -27286,20 +27171,10 @@
       "localBasename": "game_bg_static_extremeiceaksia.bundle",
       "fileHash": "872c093ea8494b0e7ff871d3c72d0999"
     },
-    "DefaultPackage/game_bg_static_farskyfallingstagemain": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c702b90ac17800face319e2d9ef92221",
-      "localBasename": "game_bg_static_farskyfallingstagemain.bundle",
-      "fileHash": "c702b90ac17800face319e2d9ef92221"
-    },
     "DefaultPackage/game_bg_static_feiliangcompletemainpanel": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dbbe6ca7996a3e4f6f82a249594f7e27",
       "localBasename": "game_bg_static_feiliangcompletemainpanel.bundle",
       "fileHash": "dbbe6ca7996a3e4f6f82a249594f7e27"
-    },
-    "DefaultPackage/game_bg_static_finddifferentgame": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/d8cf5a54ecf8baacc78b06aef2e3fe2d",
-      "localBasename": "game_bg_static_finddifferentgame.bundle",
-      "fileHash": "d8cf5a54ecf8baacc78b06aef2e3fe2d"
     },
     "DefaultPackage/game_bg_static_flyingkingvans": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9b06e91e8e607a65cd0d82ba0879057e",
@@ -27335,6 +27210,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2610e4cf42a33c393e2afa5475b7aa1f",
       "localBasename": "game_bg_static_getglwmain.bundle",
       "fileHash": "2610e4cf42a33c393e2afa5475b7aa1f"
+    },
+    "DefaultPackage/game_bg_static_gethhjsmain": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/654fc804509943154bac3226e512ea8d",
+      "localBasename": "game_bg_static_gethhjsmain.bundle",
+      "fileHash": "654fc804509943154bac3226e512ea8d"
     },
     "DefaultPackage/game_bg_static_gethjjsmain": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a29d93ed02a009117eed13c7dfa13f33",
@@ -27391,11 +27271,6 @@
       "localBasename": "game_bg_static_hdmz.bundle",
       "fileHash": "beb36f2867024f8282630f2e86f6c4be"
     },
-    "DefaultPackage/game_bg_static_henantravelsubsidy": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/12977fc775aa41ea2eec694a7e9e84d2",
-      "localBasename": "game_bg_static_henantravelsubsidy.bundle",
-      "fileHash": "12977fc775aa41ea2eec694a7e9e84d2"
-    },
     "DefaultPackage/game_bg_static_hundunailan": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7f8792edfc0c42aff257855044b35ded",
       "localBasename": "game_bg_static_hundunailan.bundle",
@@ -27410,11 +27285,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/15868aab21ae86eda1844b7706ed4b55",
       "localBasename": "game_bg_static_initiallyroutepanel.bundle",
       "fileHash": "15868aab21ae86eda1844b7706ed4b55"
-    },
-    "DefaultPackage/game_bg_static_jiaguwengame": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c9140e2cb49a89c366641aa0180a1a32",
-      "localBasename": "game_bg_static_jiaguwengame.bundle",
-      "fileHash": "c9140e2cb49a89c366641aa0180a1a32"
     },
     "DefaultPackage/game_bg_static_landisstrong": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9a149a92496a40a8fdb14d36f416f7d9",
@@ -27601,6 +27471,11 @@
       "localBasename": "game_bg_static_stardiamond.bundle",
       "fileHash": "16bf9f7394b0c52678f7371c7d99fd97"
     },
+    "DefaultPackage/game_bg_static_stiamegapanel": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/93e5aed6e63670e87ef77a129b3d5bfe",
+      "localBasename": "game_bg_static_stiamegapanel.bundle",
+      "fileHash": "93e5aed6e63670e87ef77a129b3d5bfe"
+    },
     "DefaultPackage/game_bg_static_team": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cf4ca687c52e6b47e93a44782c7aff1f",
       "localBasename": "game_bg_static_team.bundle",
@@ -27652,9 +27527,9 @@
       "fileHash": "6c111d9da1f77f10f7ca3b9448b1d2f0"
     },
     "DefaultPackage/game_bg_dyna_autocardhandbook": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/1052cfd8eaee346016ebf1b5b040ed70",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2d33144a4650676ba8e443f5dacd6e9b",
       "localBasename": "game_bg_dyna_autocardhandbook.bundle",
-      "fileHash": "1052cfd8eaee346016ebf1b5b040ed70"
+      "fileHash": "2d33144a4650676ba8e443f5dacd6e9b"
     },
     "DefaultPackage/game_bg_dyna_autocardscene": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b9474151ca9445e78ad629aaab87e7a4",
@@ -27762,9 +27637,9 @@
       "fileHash": "bced96cd09b84e57cd637dbb432d3318"
     },
     "DefaultPackage/art_autocard_effect": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7df1e82b8d372af1c5c5b5394701aefd",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/641f05c4d528cf61051b21025ee2d709",
       "localBasename": "art_autocard_effect.bundle",
-      "fileHash": "7df1e82b8d372af1c5c5b5394701aefd"
+      "fileHash": "641f05c4d528cf61051b21025ee2d709"
     },
     "DefaultPackage/art_autocard_effect_gaiya": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c6b8a200d271b8d4506302b37bb49f8c",
@@ -28527,9 +28402,9 @@
       "fileHash": "dc38527d5885e015ca0f2f20638ec20a"
     },
     "DefaultPackage/skilltimeline_effects_2900871": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6eed42e85c4d64e0960a48708515b8b7",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b137c6324e492579102305db791a0356",
       "localBasename": "skilltimeline_effects_2900871.bundle",
-      "fileHash": "6eed42e85c4d64e0960a48708515b8b7"
+      "fileHash": "b137c6324e492579102305db791a0356"
     },
     "DefaultPackage/skilltimeline_signals": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/c64a699d0fd0e98a6be55c27e2a32311",
@@ -28577,9 +28452,9 @@
       "fileHash": "fbb550094cde5d8d57ade315adbd0e3c"
     },
     "DefaultPackage/defaultpackage_share_assets_art_effects_material.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/48a16ec06e4ba9bf56597e29f20476ea",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/b3619a2db00de2233422eacc32209f38",
       "localBasename": "defaultpackage_share_assets_art_effects_material.bundle.bundle",
-      "fileHash": "48a16ec06e4ba9bf56597e29f20476ea"
+      "fileHash": "b3619a2db00de2233422eacc32209f38"
     },
     "DefaultPackage/defaultpackage_share_assets_art_effects_model.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/2c929c859beaac9288928551abf98ee7",
@@ -28597,9 +28472,9 @@
       "fileHash": "93052b0c309364af678bdeecb87fd66d"
     },
     "DefaultPackage/defaultpackage_share_assets_art_effects_texture_new_common.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/633a4106d25c2ca2dea893171b183e62",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a30e187de3c7fe8f25cb7a36553f4ed4",
       "localBasename": "defaultpackage_share_assets_art_effects_texture_new_common.bundle.bundle",
-      "fileHash": "633a4106d25c2ca2dea893171b183e62"
+      "fileHash": "a30e187de3c7fe8f25cb7a36553f4ed4"
     },
     "DefaultPackage/defaultpackage_share_assets_art_environmental_texture.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7c05d7c314676f37a8e2e7709b2a7bd9",
@@ -28607,9 +28482,9 @@
       "fileHash": "7c05d7c314676f37a8e2e7709b2a7bd9"
     },
     "DefaultPackage/defaultpackage_share_assets_art_effects_material_new.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/f8bd9ce163c15c888c4c8485f3b9aa50",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/42c5c03c59fd03c2f887c0e4a343bc80",
       "localBasename": "defaultpackage_share_assets_art_effects_material_new.bundle.bundle",
-      "fileHash": "f8bd9ce163c15c888c4c8485f3b9aa50"
+      "fileHash": "42c5c03c59fd03c2f887c0e4a343bc80"
     },
     "DefaultPackage/defaultpackage_share_assets_thirdparty_spine_runtime_spine-unity_skeletondatamodifierassets_blendmodematerials.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7d4e1a790eb1c733bc42a2b43a0caa81",
@@ -28642,9 +28517,9 @@
       "fileHash": "ceea81e7541d252531046c6bc5d06909"
     },
     "DefaultPackage/defaultpackage_share_assets_art_autocard_effects_material_new.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4eb91516138fbf77d3d173f0c3e8d417",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/4e2c20150670f991952da062f274cb5d",
       "localBasename": "defaultpackage_share_assets_art_autocard_effects_material_new.bundle.bundle",
-      "fileHash": "4eb91516138fbf77d3d173f0c3e8d417"
+      "fileHash": "4e2c20150670f991952da062f274cb5d"
     },
     "DefaultPackage/defaultpackage_share_assets_art_autocard_effects_material.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9f6e392f79f7b9bea952ca9159360a1d",
@@ -28657,9 +28532,9 @@
       "fileHash": "5dc407495d7535adb2cb9217c4161fe0"
     },
     "DefaultPackage/defaultpackage_share_assets_art_autocard_effects_texture_new_common.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/bdaa1b2997fac15ca989915f45efbe9f",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/60ff2c8e55d2ee404e7a8b92cdeca376",
       "localBasename": "defaultpackage_share_assets_art_autocard_effects_texture_new_common.bundle.bundle",
-      "fileHash": "bdaa1b2997fac15ca989915f45efbe9f"
+      "fileHash": "60ff2c8e55d2ee404e7a8b92cdeca376"
     },
     "DefaultPackage/defaultpackage_share_assets_art_effects_texture_new_common_materials.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7cc43981527a04cb033a68ee159e1841",
@@ -28677,9 +28552,9 @@
       "fileHash": "17dd255e84c2cf302981336a48941026"
     },
     "DefaultPackage/defaultpackage_share_assets_art_autocard_effects_model.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/14d7f94c3bc91162903f90485d2913e1",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/8ae951de56996b67c73b4a8415ed0d88",
       "localBasename": "defaultpackage_share_assets_art_autocard_effects_model.bundle.bundle",
-      "fileHash": "14d7f94c3bc91162903f90485d2913e1"
+      "fileHash": "8ae951de56996b67c73b4a8415ed0d88"
     },
     "DefaultPackage/defaultpackage_share_assets_game_ui_funnybubbleshoot_images.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/a76625f05ff1926f78903d4d3c62f3bb",
@@ -28721,11 +28596,6 @@
       "localBasename": "defaultpackage_share_assets_game_spine_fairylandgame_move.bundle.bundle",
       "fileHash": "ef3d296cfd57571e718b1e6ac9f3a585"
     },
-    "DefaultPackage/defaultpackage_share_assets_game_spine_fourspiritsactivityseer.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/79065446647f341ffd98240b740456c4",
-      "localBasename": "defaultpackage_share_assets_game_spine_fourspiritsactivityseer.bundle.bundle",
-      "fileHash": "79065446647f341ffd98240b740456c4"
-    },
     "DefaultPackage/defaultpackage_share_assets_game_spine_legendofdice_legendofdice_seer.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/9b6e6f4c4aab871de7c99693947d6ae9",
       "localBasename": "defaultpackage_share_assets_game_spine_legendofdice_legendofdice_seer.bundle.bundle",
@@ -28751,6 +28621,21 @@
       "localBasename": "defaultpackage_share_assets_game_spine_namecard_smallcard_weiskincard.bundle.bundle",
       "fileHash": "0decf6ff73347aed69f5b7fb39511664"
     },
+    "DefaultPackage/defaultpackage_share_assets_game_spine_petdictionaryactivity_boss.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/6418d7600bbe1d58095957b4e9fd54fe",
+      "localBasename": "defaultpackage_share_assets_game_spine_petdictionaryactivity_boss.bundle.bundle",
+      "fileHash": "6418d7600bbe1d58095957b4e9fd54fe"
+    },
+    "DefaultPackage/defaultpackage_share_assets_game_spine_petdictionaryactivity_monster.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e3677b44ff56bbd398ffbc7dc0aefdf1",
+      "localBasename": "defaultpackage_share_assets_game_spine_petdictionaryactivity_monster.bundle.bundle",
+      "fileHash": "e3677b44ff56bbd398ffbc7dc0aefdf1"
+    },
+    "DefaultPackage/defaultpackage_share_assets_game_spine_petdictionaryactivity_role.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/e7c3cfb974749dcb037e7de61350c533",
+      "localBasename": "defaultpackage_share_assets_game_spine_petdictionaryactivity_role.bundle.bundle",
+      "fileHash": "e7c3cfb974749dcb037e7de61350c533"
+    },
     "DefaultPackage/defaultpackage_share_assets_game_spine_somuamodel.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5eb60db802f7c348161a356175c35588",
       "localBasename": "defaultpackage_share_assets_game_spine_somuamodel.bundle.bundle",
@@ -28772,9 +28657,9 @@
       "fileHash": "9e5b6f532881b8320bb91667f5000594"
     },
     "DefaultPackage/defaultpackage_share_packages_com_unity_textmeshpro_editor resources_gizmos.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dadf3cd42b8e48dbae3370b0ea63e905",
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/fc819dede111e85fbb74384782edb6ca",
       "localBasename": "defaultpackage_share_packages_com_unity_textmeshpro_editor resources_gizmos.bundle.bundle",
-      "fileHash": "dadf3cd42b8e48dbae3370b0ea63e905"
+      "fileHash": "fc819dede111e85fbb74384782edb6ca"
     },
     "DefaultPackage/defaultpackage_share_assets_art_ui_assets_npc_model_1.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/079d844c9cc6188bac684fb491972602",
@@ -29076,11 +28961,6 @@
       "localBasename": "defaultpackage_share_assets_art_autocard_texture_txtsprite_hitcard.bundle.bundle",
       "fileHash": "7516040fd4fc5416d2a86e666163d331"
     },
-    "DefaultPackage/defaultpackage_share_assets_game_ui_staraiouskinmegapanel_images.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/1b36fe83960d24660a24b87f37cbb240",
-      "localBasename": "defaultpackage_share_assets_game_ui_staraiouskinmegapanel_images.bundle.bundle",
-      "fileHash": "1b36fe83960d24660a24b87f37cbb240"
-    },
     "DefaultPackage/defaultpackage_share_assets_textmesh pro_resources_sprite assets.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/87ff17130ae479f6a440dda296325d9c",
       "localBasename": "defaultpackage_share_assets_textmesh pro_resources_sprite assets.bundle.bundle",
@@ -29201,6 +29081,11 @@
       "localBasename": "defaultpackage_share_assets_art_autocard_spine_canglan2.bundle.bundle",
       "fileHash": "f92576cfef56d67dafd01b99ee558ee6"
     },
+    "DefaultPackage/defaultpackage_share_assets_game_ui_autocarddeck_depend.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/fd3086de256101d04d0fc143ba52c68a",
+      "localBasename": "defaultpackage_share_assets_game_ui_autocarddeck_depend.bundle.bundle",
+      "fileHash": "fd3086de256101d04d0fc143ba52c68a"
+    },
     "DefaultPackage/defaultpackage_share_assets_game_ui_autocardcollectionhreo_images.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/bc154c5d8594c4aec300469861967a10",
       "localBasename": "defaultpackage_share_assets_game_ui_autocardcollectionhreo_images.bundle.bundle",
@@ -29215,16 +29100,6 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/76d0a2fe0f1408cbdbc524c670fa3b3a",
       "localBasename": "defaultpackage_share_assets_art_autocard_spine_character_xiaohuohou.bundle.bundle",
       "fileHash": "76d0a2fe0f1408cbdbc524c670fa3b3a"
-    },
-    "DefaultPackage/defaultpackage_share_assets_editor_psdconverter_templateuiprefab.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dd603ca991209fbbe919e4940ea8de3f",
-      "localBasename": "defaultpackage_share_assets_editor_psdconverter_templateuiprefab.bundle.bundle",
-      "fileHash": "dd603ca991209fbbe919e4940ea8de3f"
-    },
-    "DefaultPackage/defaultpackage_share_assets_game_startup.bundle": {
-      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/694e7469911ccad225a39a4788229ecf",
-      "localBasename": "defaultpackage_share_assets_game_startup.bundle.bundle",
-      "fileHash": "694e7469911ccad225a39a4788229ecf"
     },
     "DefaultPackage/defaultpackage_share_assets_game_ui_petbag_images.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/cc461a4585ca0298cbee7be6448a1ad7",
@@ -29245,6 +29120,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/72759b482e1b80576fe8a566a0a3dac4",
       "localBasename": "defaultpackage_share_assets_art_ui_assets_fightresource_pet.bundle.bundle",
       "fileHash": "72759b482e1b80576fe8a566a0a3dac4"
+    },
+    "DefaultPackage/defaultpackage_share_assets_game_startup.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/694e7469911ccad225a39a4788229ecf",
+      "localBasename": "defaultpackage_share_assets_game_startup.bundle.bundle",
+      "fileHash": "694e7469911ccad225a39a4788229ecf"
     },
     "DefaultPackage/defaultpackage_share_assets_game_ui_chessgamemain_images_chessgamearenamain.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/7e6ca4964781deb1beb5393ddbf2e18a",
@@ -29340,6 +29220,11 @@
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/ff689adb347e77058154c3177428f1dd",
       "localBasename": "defaultpackage_share_assets_game_ui_luckyrocketgameentry_spine_roamwriterreturn.bundle.bundle",
       "fileHash": "ff689adb347e77058154c3177428f1dd"
+    },
+    "DefaultPackage/defaultpackage_share_assets_editor_psdconverter_templateuiprefab.bundle": {
+      "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/dd603ca991209fbbe919e4940ea8de3f",
+      "localBasename": "defaultpackage_share_assets_editor_psdconverter_templateuiprefab.bundle.bundle",
+      "fileHash": "dd603ca991209fbbe919e4940ea8de3f"
     },
     "DefaultPackage/defaultpackage_share_assets_game_ui_storyanniversary2026activitycenter_images.bundle": {
       "remoteFilename": "https://newseer.61.com/Assets/StandaloneWindows64/DefaultPackage/5899c4a9ffa810f02154eeae729f8840",
